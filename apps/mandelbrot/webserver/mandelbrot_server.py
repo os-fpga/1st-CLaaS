@@ -304,6 +304,7 @@ MAIN APPLICATION
 class MandelbrotApplication(FPGAServerApplication):
     
     def __init__(self, args):
+        self.args = args  # associateEC2Instance() needs these before FPGAServerApplication.__init__() sets them.
         if args["instance"]:
             # TODO: THIS IS NOT CORRECT FOR MULTIPLE USERS. NEED ONLY THE FIRST USER TO START THE WEBSERVER.
             self.associateEC2Instance()
