@@ -164,9 +164,9 @@ m4_define(['m4_makerchip_module_with_random_kernel_tb'], [' m4_ifelse_block(M4_M
    // Makerchip interfaces with this module, coded in SV.
    m4_makerchip_module
       // Instantiate a 1st CLaaS kernel with random inputs.
-      logic [511:0] in_data = {2{RW_rand_vect[255:0]}};
-      logic in_avail = ^ RW_rand_vect[7:0];
-      logic out_ready = ^ RW_rand_vect[15:8];
+      wire [511:0] in_data = {2{RW_rand_vect[255:0]}};
+      wire in_avail = ^ RW_rand_vect[7:0];
+      wire out_ready = ^ RW_rand_vect[15:8];
 
       $1['']_kernel kernel (
             .*,  // clk, reset, and signals above
