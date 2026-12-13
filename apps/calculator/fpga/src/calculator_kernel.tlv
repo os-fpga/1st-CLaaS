@@ -1,7 +1,7 @@
 \m4_TLV_version 1d: tl-x.org
 \SV
 m4+definitions(['
-   m4_include_url(['https://raw.githubusercontent.com/stevehoover/makerchip_examples/ceebf870862e222ebc6eaf92d5a7fb85a525d069/1st-claas_template_with_macros.tlv'])
+   m4_include_url(['https://raw.githubusercontent.com/stevehoover/makerchip_examples/5452d50c645199859af58a5740e575e767f5afa3/1st-claas_template_with_macros.tlv'])
 '])
 m4_makerchip_module_with_random_kernel_tb(my, ['assign passed = cyc_cnt > 20;'])
 m4+definitions([''])  // A hack to reset line alignment to address the fact that the above macro is multi-line. 
